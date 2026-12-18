@@ -69,3 +69,8 @@ Masters skaters share the ice with the Advanced group and are invited to partici
  Long track programs will be delivered in partnership with CSSA at the the Olympic Oval in Calgary.
 
 Skate rentals – If you need to rent skates, our club will be renting long-track skates for $50 for the season if we have the size your skater needs. If we don’t have the right size for your skater, the Oval Shop rents skates for $180 for the season.  If you need skates from the Oval shop, please call them ASAP as their long track rental skates for the season go quickly.
+
+
+## Drop in
+
+Drop in for other Alberta club skaters — register through [IceReg](https://icereg.ca/#!/events/banffcanmore-speed-skating-club-20262027).
